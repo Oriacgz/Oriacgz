@@ -185,8 +185,8 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Oriacgz&amp;include_all_commits=true&amp;show_icons=true&amp;hide_border=true&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;icon_color=A4E7DE&amp;ring_color=FFD6A1&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="GitHub Statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oriacgz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;border_radius=0&amp;card_width=470" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Oriacgz&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;border_color=112239&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;icon_color=A4E7DE&amp;ring_color=FFD6A1&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oriacgz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;border_color=112239&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="Most Used Languages"/>
 
 <br/><br/>
 

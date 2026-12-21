@@ -19,7 +19,7 @@ B.E. Information Technology &nbsp; / &nbsp; India &nbsp; / &nbsp; **Open to Oppo
 
 </div>
 
-<p align="center"><img src="./assets/motif-summit.svg" width="168" alt=""/></p>
+<p align="center"><img src="./assets/motif-summit.svg" width="302" alt=""/></p>
 
 <h2 align="center">About Me</h2>
 
@@ -98,7 +98,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </tr>
 </table>
 
-<p align="center"><img src="./assets/motif-pines.svg" width="168" alt=""/></p>
+<p align="center"><img src="./assets/motif-pines.svg" width="302" alt=""/></p>
 
 <h2 align="center">Tech Stack</h2>
 
@@ -179,7 +179,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 | Data Engineering | 3 / 5 | Pandas, NumPy, Data Preprocessing |
 | MLOps | 3 / 5 | Model Deployment, Docker, API Integration |
 
-<p align="center"><img src="./assets/motif-lake.svg" width="168" alt=""/></p>
+<p align="center"><img src="./assets/motif-lake.svg" width="302" alt=""/></p>
 
 <h2 align="center">GitHub Analytics</h2>
 
@@ -225,35 +225,50 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 </div>
 
-### Currently Learning
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+<p align="center"><img src="./assets/focus-book.svg" width="68" alt=""/><br/><strong>Currently Learning</strong></p>
 
 - Advanced System Design
 - Distributed Systems
 - Transformer Architectures
 - Cloud Native Engineering
 
-### Currently Building
+</td>
+<td width="50%" valign="top">
+<p align="center"><img src="./assets/focus-tools.svg" width="68" alt=""/><br/><strong>Currently Building</strong></p>
 
 - AI Integrated Applications
 - Full Stack Web Platforms
 - Scalable Backend Services
 - Personal Engineering Portfolio
 
-### Exploring
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p align="center"><img src="./assets/focus-compass.svg" width="68" alt=""/><br/><strong>Exploring</strong></p>
 
 - Agentic AI
 - Retrieval Augmented Generation
 - MLOps Pipelines
 - Open Source Contributions
 
-### Open To
+</td>
+<td width="50%" valign="top">
+<p align="center"><img src="./assets/focus-plane.svg" width="68" alt=""/><br/><strong>Open To</strong></p>
 
 - Software Engineering Internships
 - Backend Engineering Roles
 - AI / ML Engineering Roles
 - Open Source Collaboration
 
-<p align="center"><img src="./assets/motif-cat.svg" width="168" alt=""/></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="./assets/motif-cat.svg" width="302" alt=""/></p>
 
 <h2 align="center">Beyond The Code</h2>
 
@@ -273,7 +288,7 @@ When I'm not coding, you'll probably find me:
 - Enjoying rainy-night aesthetics
 - Experimenting with emerging technology
 
-<p align="center"><img src="./assets/motif-mail.svg" width="168" alt=""/></p>
+<p align="center"><img src="./assets/motif-mail.svg" width="302" alt=""/></p>
 
 <h2 align="center">Let&#x27;s Connect</h2>
 

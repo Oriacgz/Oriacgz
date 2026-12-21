@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="102" viewBox="0 0 120 102" font-family="monospace" font-weight="bold" font-size="5">
+<title>focus-tools</title>
+<g fill="#203857" stroke="#203857" stroke-width=".48">
+<text x="87 90 93 96 99 102" y="3">######</text>
+<text x="84 90 96 102" y="6">####</text>
+<text x="84 87 90 93 96 99" y="9">######</text>
+<text x="84 90 96" y="12">###</text>
+<text x="81 84 87 90 93 96" y="15">######</text>
+<text x="78 84 90 96" y="18">####</text>
+<text x="78 81 84 87 90 93" y="21">######</text>
+<text x="84 87 90" y="24">###</text>
+<text x="96" y="75">#</text>
+<text x="90 93 96 99 102" y="78">#####</text>
+<text x="90 93 96 99 102" y="81">#####</text>
+<text x="90 93 96 99 102" y="84">#####</text>
+<text x="96" y="87">#</text>
+</g>
+<g fill="#395573" stroke="#395573" stroke-width=".48">
+<text x="18 21 24 27 30 33 36 39 42 45 48 51 54 57 60 63 66 69 72 75 78 81 84" y="93">=======================</text>
+</g>
+<g fill="#55799b" stroke="#55799b" stroke-width=".48">
+<text x="69 72" y="33">##</text>
+<text x="66 69 72" y="36">###</text>
+<text x="63 66 69" y="39">###</text>
+<text x="63 66" y="42">##</text>
+<text x="54" y="48">#</text>
+<text x="51 54 57" y="51">###</text>
+<text x="48 51 54" y="54">###</text>
+<text x="45 48 51" y="57">###</text>
+<text x="42 45 48" y="60">###</text>
+<text x="39 42 45" y="63">###</text>
+<text x="36 39 42" y="66">###</text>
+<text x="33 36 39" y="69">###</text>
+<text x="30 33 36" y="72">###</text>
+<text x="27 30 33" y="75">###</text>
+<text x="24 27 30" y="78">###</text>
+<text x="21 24 27" y="81">###</text>
+<text x="18 21 24" y="84">###</text>
+</g>
+<g fill="#709cc0" stroke="#709cc0" stroke-width=".48">
+<text x="81" y="9">#</text>
+<text x="78 81 87 93 99 102" y="12">######</text>
+<text x="75 78 99 102 105" y="15">#####</text>
+<text x="72 75 81 87 93 99 102 105 108" y="18">#########</text>
+<text x="72 75 96 99 102 105 108" y="21">#######</text>
+<text x="72 75 78 81 93 96 99 102 105 108" y="24">##########</text>
+<text x="72 75 78 81 84 87 90 93 96 99 102 105 108" y="27">#############</text>
+<text x="72 75 78 81 84 87 90 93 96 99 102 105 108" y="30">#############</text>
+<text x="75 78 81 84 87 90 93 96 99 102 105" y="33">###########</text>
+<text x="78 81 84 87 90 93 96 99 102" y="36">#########</text>
+<text x="81 84 87 90 93 96 99" y="39">#######</text>
+<text x="90" y="42">#</text>
+</g>
+<g fill="#a3ccec" stroke="#a3ccec" stroke-width=".48">
+<text x="75" y="36">#</text>
+<text x="72 75" y="39">##</text>
+<text x="69 72" y="42">##</text>
+<text x="69" y="45">#</text>
+<text x="57 60" y="54">##</text>
+<text x="54 57" y="57">##</text>
+<text x="51 54" y="60">##</text>
+<text x="48 51" y="63">##</text>
+<text x="45 48" y="66">##</text>
+<text x="42 45" y="69">##</text>
+<text x="39 42" y="72">##</text>
+<text x="36 39" y="75">##</text>
+<text x="33 36" y="78">##</text>
+<text x="30 33" y="81">##</text>
+<text x="27 30" y="84">##</text>
+</g>
+<g fill="#397e83" stroke="#397e83" stroke-width=".48">
+<text x="39 42 45" y="33">###</text>
+<text x="42 45 48" y="36">###</text>
+<text x="45 48 51" y="39">###</text>
+<text x="48 51 54" y="42">###</text>
+<text x="51 54 57" y="45">###</text>
+<text x="57 60 63" y="48">###</text>
+<text x="60 63 66" y="51">###</text>
+<text x="63 66 69" y="54">###</text>
+<text x="66 69 72" y="57">###</text>
+<text x="69 72 75" y="60">###</text>
+<text x="72 75 78" y="63">###</text>
+<text x="75 78 81" y="66">###</text>
+<text x="78 81 84" y="69">###</text>
+</g>
+<g fill="#68b6b4" stroke="#68b6b4" stroke-width=".48">
+<text x="96" y="66">#</text>
+<text x="87 90 93 96 99 102 105" y="69">#######</text>
+<text x="84 87 90 93 96 99 102 105 108" y="72">#########</text>
+<text x="81 84 87 90 93 99 102 105 108 111" y="75">##########</text>
+<text x="81 84 87 105 108 111" y="78">######</text>
+<text x="81 84 87 105 108 111" y="81">######</text>
+<text x="81 84 87 105 108 111" y="84">######</text>
+<text x="81 84 87 90 93 99 102 105 108 111" y="87">##########</text>
+<text x="84 87 90 93 96 99 102 105 108" y="90">#########</text>
+<text x="87 90 93 96 99 102 105" y="93">#######</text>
+<text x="96" y="96">#</text>
+</g>
+<g fill="#a4e7de" stroke="#a4e7de" stroke-width=".48">
+<text x="48 51" y="33">##</text>
+<text x="51 54" y="36">##</text>
+<text x="54 57" y="39">##</text>
+<text x="57 60" y="42">##</text>
+<text x="60 63 66" y="45">###</text>
+<text x="66 69" y="48">##</text>
+<text x="69 72" y="51">##</text>
+<text x="72 75" y="54">##</text>
+<text x="75 78" y="57">##</text>
+<text x="78 81" y="60">##</text>
+<text x="81 84" y="63">##</text>
+<text x="84 87" y="66">##</text>
+</g>
+<g fill="#e39962" stroke="#e39962" stroke-width=".48">
+<text x="33" y="6">#</text>
+<text x="24 27 30 33 36" y="9">#####</text>
+<text x="27 30 33 36 39" y="12">#####</text>
+<text x="33 36 39 42" y="15">####</text>
+<text x="36 39 42 45 48" y="18">#####</text>
+<text x="33 36 39 42 45 48 51" y="21">#######</text>
+<text x="30 33 36 39 42 45 48 51 54" y="24">#########</text>
+<text x="27 30 33 36 39 42 45 48 51 54 57" y="27">###########</text>
+<text x="24 27 30 33 36 39 42 45 48 51 54 57 60" y="30">#############</text>
+<text x="18 24 27 30 33 36 54 57" y="33">########</text>
+<text x="24 27 30 33 36 39" y="36">######</text>
+<text x="30 33 36 39 42" y="39">#####</text>
+<text x="36 39 42 45" y="42">####</text>
+</g>
+<g fill="#ffd6a1" stroke="#ffd6a1" stroke-width=".48">
+<text x="21" y="9">#</text>
+<text x="18 21 24" y="12">###</text>
+<text x="15 18 21 24 27 30" y="15">######</text>
+<text x="12 15 18 21 24 27 30 33" y="18">########</text>
+<text x="9 12 15 18 21 24 27 30" y="21">########</text>
+<text x="6 9 12 15 18 21 24 27" y="24">########</text>
+<text x="9 12 15 18 21 24" y="27">######</text>
+<text x="15 18 21" y="30">###</text>
+<text x="24" y="54">+</text>
+<text x="24" y="57">+</text>
+<text x="18 21 27 30" y="60">++++</text>
+<text x="24" y="63">+</text>
+<text x="24" y="66">+</text>
+</g>
+<g fill="#fff0cd" stroke="#fff0cd" stroke-width=".48">
+<text x="24" y="60">@</text>
+</g>
+</svg>

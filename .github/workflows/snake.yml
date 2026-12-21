@@ -2,6 +2,12 @@
 name: Generate Contribution Snake
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/snake.yml'
+      - '.github/activity.py'
+      - 'README.md'
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -15,15 +21,24 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate blue contribution snake
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generate lake-themed contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Oriacgz
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%234A6FA5&color_dots=%23EBF4FF,%23B8D8FA,%238FC1FF,%234A6FA5,%232C3E52
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%238FC1FF&color_dots=%230D1224,%232C3E52,%233D5570,%234A6FA5,%238FC1FF
+            dist/github-contribution-grid-snake.svg?color_snake=%23244764&color_dots=%23ECF5FF,%23BAE1FF,%237597BB,%23395573,%23112239
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23FFD6A1&color_dots=%23112239,%23395573,%236588AB,%23BAE1FF,%23A4E7DE
 
-      - name: Publish snake animation
+      - name: Draw the contribution chart
+        run: python3 .github/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Publish chart and snake animations
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

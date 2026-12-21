@@ -1,67 +1,40 @@
-
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="Midnight Rain Banner"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/midnight-lake-still.svg"/>
+  <img width="100%" src="./assets/midnight-lake.svg" alt="Snow falling over the alpine lake, with a deer and a sleeping cat"/>
+</picture>
 
-<br/>
+# hi, i'm apoorva
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=3000&pause=1000&color=8FC1FF&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=65&lines=%3E+hi%2C+i'm+apoorva_;%3E+software+engineer+in+progress;%3E+building+things+that+matter;%3E+code.+coffee.+rain.;%3E+welcome+to+my+digital+space." alt="Animated Typing Introduction"/>
+**software engineer in progress** &nbsp; / &nbsp; building things that matter
 
-<br/>
+*code. coffee. rain. welcome to my digital space.*
 
-<img src="https://img.shields.io/badge/B.E.-Information%20Technology-3D5570?style=flat-square&labelColor=0d1224"/>
-<img src="https://img.shields.io/badge/Location-India-2C3E52?style=flat-square&labelColor=0d1224&logo=googlemaps&logoColor=8FC1FF"/>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-4A6FA5?style=flat-square&labelColor=0d1224"/>
+B.E. Information Technology &nbsp; / &nbsp; India &nbsp; / &nbsp; **Open to Opportunities**
 
-<br/><br/>
+[LinkedIn](https://www.linkedin.com/in/apoorva-puranik-62702b273/) &nbsp; / &nbsp; [Gmail](mailto:papoorva25@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/Oriacgz) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/oriacgzz/)
 
-<a href="https://www.linkedin.com/in/apoorva-puranik-62702b273/">
-<img src="https://img.shields.io/badge/LinkedIn-3D5570?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:papoorva25@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-2C3E52?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Oriacgz">
-<img src="https://img.shields.io/badge/GitHub-0d1224?style=for-the-badge&logo=github&logoColor=8FC1FF"/>
-</a>
-<a href="https://www.instagram.com/oriacgzz/">
-<img src="https://img.shields.io/badge/Instagram-4A6FA5?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Oriacgz&style=flat-square&color=4a6fa5&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/Oriacgz?style=flat-square&color=3d5570&labelColor=0d1224&logo=github&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/Oriacgz?style=flat-square&color=8fc1ff&labelColor=0d1224&logo=github&label=STARS"/>
+[Profile views](https://komarev.com/ghpvc/?username=Oriacgz&style=flat-square&color=4a6fa5&label=PROFILE+VIEWS) &nbsp; - &nbsp; [Followers](https://img.shields.io/github/followers/Oriacgz?style=flat-square&color=3d5570&labelColor=0d1224&logo=github&label=FOLLOWERS) &nbsp; - &nbsp; [Stars](https://img.shields.io/github/stars/Oriacgz?style=flat-square&color=8fc1ff&labelColor=0d1224&logo=github&label=STARS)
 
 </div>
 
----
+<p align="center"><img src="./assets/motif-summit.svg" width="168" alt=""/></p>
 
-## 🌧️ About Me
+<h2 align="center">About Me</h2>
 
-<img align="right" width="35%" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-Github/main/StarStruckKirby.gif" alt="Animated Kirby"/>
+<div align="center">
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Apoorva Puranik"
-        self.role = "Software Engineer"
-        self.location = "India"
+**Apoorva Puranik** &nbsp; / &nbsp; Software Engineer &nbsp; / &nbsp; India
 
-        self.interests = [
-            "Backend Engineering",
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Full Stack Development",
-            "Cloud & DevOps"
-        ]
+*Building & Learning*
 
-        self.current_status = "Building & Learning"
+Backend Engineering &nbsp; / &nbsp; Artificial Intelligence &nbsp; / &nbsp; Machine Learning<br/>
+Full Stack Development &nbsp; / &nbsp; Cloud & DevOps
 
-    def philosophy(self):
-        return "Build. Break. Learn. Repeat."
-```
+**"Build. Break. Learn. Repeat."**
+
+</div>
 
 I'm **Apoorva Puranik**, an Information Technology undergraduate passionate about engineering reliable software and transforming ideas into real-world products.
 
@@ -71,17 +44,13 @@ I enjoy building scalable APIs, designing database architectures, integrating in
 
 Beyond programming, I explore **motion graphics, video editing, gaming, and creative technology**.
 
-<br clear="right"/>
-
----
-
-## ⚡ What I Do
+<h2 align="center">What I Do</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 AI / Machine Learning
+### AI / Machine Learning
 
 - Machine Learning Models
 - NLP & LLM Applications
@@ -92,7 +61,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Backend Engineering
+### Backend Engineering
 
 - REST API Development
 - Database Design
@@ -106,7 +75,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Full Stack Development
+### Full Stack Development
 
 - React & Modern Frontend
 - Node.js / Express
@@ -117,7 +86,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud & DevOps
+### Cloud & DevOps
 
 - Git & GitHub
 - Docker & Linux
@@ -129,181 +98,198 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </tr>
 </table>
 
----
+<p align="center"><img src="./assets/motif-pines.svg" width="168" alt=""/></p>
 
-## 🛠️ Tech Stack
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,cpp,rust&theme=dark&perline=6" alt="Languages"/>
-
-<br/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/languages-1-still.svg"/>
+  <img width="342" src="./assets/toolkit/languages-1.svg" alt="Python / Java / JavaScript"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/languages-2-still.svg"/>
+  <img width="342" src="./assets/toolkit/languages-2.svg" alt="TypeScript / C++ / Rust"/>
+</picture>
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite&theme=dark&perline=6" alt="Frontend"/>
-
-<br/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/frontend-1-still.svg"/>
+  <img width="342" src="./assets/toolkit/frontend-1.svg" alt="React / Next.js / Tailwind CSS"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/frontend-2-still.svg"/>
+  <img width="342" src="./assets/toolkit/frontend-2.svg" alt="HTML / CSS / Vite"/>
+</picture>
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,postgres,mongodb,mysql&theme=dark&perline=6" alt="Backend and Databases"/>
-
-<br/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/backend-1-still.svg"/>
+  <img width="342" src="./assets/toolkit/backend-1.svg" alt="Node.js / Express / Flask"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/backend-2-still.svg"/>
+  <img width="342" src="./assets/toolkit/backend-2.svg" alt="PostgreSQL / MongoDB / MySQL"/>
+</picture>
 
 ### Cloud, DevOps & Tools
 
-<img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,githubactions,linux,postman,vscode,vercel,jenkins&theme=dark&perline=6" alt="Cloud and DevOps"/>
-
-<br/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/cloud-1-still.svg"/>
+  <img width="342" src="./assets/toolkit/cloud-1.svg" alt="Docker / AWS / Google Cloud (GCP)"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/cloud-2-still.svg"/>
+  <img width="342" src="./assets/toolkit/cloud-2.svg" alt="Git / GitHub / GitHub Actions"/>
+</picture><br/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/cloud-3-still.svg"/>
+  <img width="342" src="./assets/toolkit/cloud-3.svg" alt="Linux / Postman / VS Code"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/cloud-4-still.svg"/>
+  <img width="228" src="./assets/toolkit/cloud-4.svg" alt="Vercel / Jenkins"/>
+</picture>
 
 ### AI / ML
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark&perline=4" alt="AI and ML"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/ai-1-still.svg"/>
+  <img width="228" src="./assets/toolkit/ai-1.svg" alt="Python / PyTorch"/>
+</picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit/ai-2-still.svg"/>
+  <img width="228" src="./assets/toolkit/ai-2.svg" alt="TensorFlow / Scikit-learn"/>
+</picture>
 
 </div>
 
----
-
-## 🤖 AI / ML Expertise
+<h2 align="center">AI / ML Expertise</h2>
 
 | Domain | Proficiency | Tools & Concepts |
 |:---|:---:|:---|
-| Machine Learning | ⭐⭐⭐⭐☆ | Scikit-learn, XGBoost, Classification, Model Tuning |
-| Deep Learning | ⭐⭐⭐☆☆ | Neural Networks, TensorFlow, PyTorch |
-| NLP & LLMs | ⭐⭐⭐⭐☆ | Transformers, Embeddings, RAG, LLM Integration |
-| Data Engineering | ⭐⭐⭐☆☆ | Pandas, NumPy, Data Preprocessing |
-| MLOps | ⭐⭐⭐☆☆ | Model Deployment, Docker, API Integration |
+| Machine Learning | 4 / 5 | Scikit-learn, XGBoost, Classification, Model Tuning |
+| Deep Learning | 3 / 5 | Neural Networks, TensorFlow, PyTorch |
+| NLP & LLMs | 4 / 5 | Transformers, Embeddings, RAG, LLM Integration |
+| Data Engineering | 3 / 5 | Pandas, NumPy, Data Preprocessing |
+| MLOps | 3 / 5 | Model Deployment, Docker, API Integration |
 
----
+<p align="center"><img src="./assets/motif-lake.svg" width="168" alt=""/></p>
 
-## 📊 GitHub Analytics
+<h2 align="center">GitHub Analytics</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Oriacgz&show_icons=true&theme=transparent&hide_border=true&title_color=8FC1FF&text_color=C9D3E6&icon_color=4A6FA5&include_all_commits=true" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oriacgz&layout=compact&theme=transparent&hide_border=true&title_color=8FC1FF&text_color=C9D3E6&langs_count=8" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Oriacgz&amp;include_all_commits=true&amp;show_icons=true&amp;hide_border=true&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;icon_color=A4E7DE&amp;ring_color=FFD6A1&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oriacgz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;border_radius=0&amp;card_width=470" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Oriacgz&theme=transparent&hide_border=true&ring=4A6FA5&fire=8FC1FF&currStreakLabel=8FC1FF&sideLabels=C9D3E6&dates=8A9BB7" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=Oriacgz&amp;hide_border=true&amp;background=112239&amp;ring=BAE1FF&amp;fire=FFD6A1&amp;currStreakLabel=A4E7DE&amp;currStreakNum=ECF5FF&amp;sideNums=ECF5FF&amp;sideLabels=BAE1FF&amp;dates=A5BED7&amp;stroke=395573&amp;border_radius=0" alt="GitHub Streak"/>
 
 </div>
 
----
-
-## 📈 Contribution Activity
+<h2 align="center">Contribution Activity</h2>
 
 <div align="center">
 
 <a href="https://github.com/Oriacgz?tab=overview">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Oriacgz&bg_color=0d1224&color=8fc1ff&line=4a6fa5&point=c9d3e6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity"/>
+  <img width="98%" src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/activity.svg" alt="GitHub Contribution Activity over the last 31 days"/>
 </a>
 
-<br/>
-
-<sub>View my latest contributions and development activity on GitHub.</sub>
+[View my latest contributions and development activity on GitHub.](https://github.com/Oriacgz?tab=overview)
 
 </div>
 
----
-
-## 🐍 Contribution Snake
+<h2 align="center">Contribution Snake</h2>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/github-contribution-grid-snake.svg"/>
-  <img width="100%" alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/github-contribution-grid-snake.svg" alt="Animated GitHub Contribution Snake"/>
 </picture>
 
 </div>
 
----
-
-## 🚀 Current Focus
-
-```yaml
-developer:
-  name: Apoorva Puranik
-
-  currently_learning:
-    - Advanced System Design
-    - Distributed Systems
-    - Transformer Architectures
-    - Cloud Native Engineering
-
-  currently_building:
-    - AI Integrated Applications
-    - Full Stack Web Platforms
-    - Scalable Backend Services
-    - Personal Engineering Portfolio
-
-  exploring:
-    - Agentic AI
-    - Retrieval Augmented Generation
-    - MLOps Pipelines
-    - Open Source Contributions
-
-  open_to:
-    - Software Engineering Internships
-    - Backend Engineering Roles
-    - AI / ML Engineering Roles
-    - Open Source Collaboration
-```
-
----
-
-## 🎧 Beyond The Code
+<h2 align="center">Current Focus</h2>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=800&color=8FC1FF&center=true&vCenter=true&width=650&height=55&lines=Code+by+day.+Create+by+night.;Rainy+nights+%26+Lo-Fi+beats.;Gaming+%7C+Editing+%7C+Engineering;Always+learning.+Always+building." alt="Creative Interests Animation"/>
+**Apoorva Puranik**
+
+</div>
+
+### Currently Learning
+
+- Advanced System Design
+- Distributed Systems
+- Transformer Architectures
+- Cloud Native Engineering
+
+### Currently Building
+
+- AI Integrated Applications
+- Full Stack Web Platforms
+- Scalable Backend Services
+- Personal Engineering Portfolio
+
+### Exploring
+
+- Agentic AI
+- Retrieval Augmented Generation
+- MLOps Pipelines
+- Open Source Contributions
+
+### Open To
+
+- Software Engineering Internships
+- Backend Engineering Roles
+- AI / ML Engineering Roles
+- Open Source Collaboration
+
+<p align="center"><img src="./assets/motif-cat.svg" width="168" alt=""/></p>
+
+<h2 align="center">Beyond The Code</h2>
+
+<div align="center">
+
+*Code by day. Create by night. Rainy nights & Lo-Fi beats.*<br/>
+Gaming | Editing | Engineering<br/>
+Always learning. Always building.
 
 </div>
 
 When I'm not coding, you'll probably find me:
 
-- 🎮 Playing competitive games
-- 🎬 Creating edits and motion graphics
-- 🎵 Listening to lo-fi and ambient music
-- 🌧️ Enjoying rainy-night aesthetics
-- 🧪 Experimenting with emerging technology
+- Playing competitive games
+- Creating edits and motion graphics
+- Listening to lo-fi and ambient music
+- Enjoying rainy-night aesthetics
+- Experimenting with emerging technology
 
----
+<p align="center"><img src="./assets/motif-mail.svg" width="168" alt=""/></p>
 
-## 🤝 Let's Connect
+<h2 align="center">Let&#x27;s Connect</h2>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=8FC1FF&center=true&vCenter=true&width=620&height=55&lines=Let's+build+something+interesting.;Open+to+ideas+and+collaboration." alt="Collaboration Invitation"/>
+**Let's build something interesting.**<br/>
+Open to ideas and collaboration.
 
-<br/>
-
-<a href="mailto:papoorva25@gmail.com">
-<img src="https://img.shields.io/badge/Email-3D5570?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/apoorva-puranik-62702b273/">
-<img src="https://img.shields.io/badge/LinkedIn-2C3E52?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Oriacgz">
-<img src="https://img.shields.io/badge/GitHub-0d1224?style=for-the-badge&logo=github&logoColor=8FC1FF"/>
-</a>
-<a href="https://www.instagram.com/oriacgzz/">
-<img src="https://img.shields.io/badge/Instagram-4A6FA5?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<br/><br/>
+[Email](mailto:papoorva25@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/apoorva-puranik-62702b273/) &nbsp; / &nbsp; [GitHub](https://github.com/Oriacgz) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/oriacgzz/)
 
 **"Build. Break. Learn. Repeat."**
 
-<br/>
-
-<img src="./assets/divider.gif" width="100%" alt="Animated Rain Divider"/>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lake-ripples-still.svg"/>
+  <img width="100%" src="./assets/lake-ripples.svg" alt="Monsoon rain and a waterfall flowing into the lake"/>
+</picture>
 
 <sub>Designed with code, coffee, and a little bit of rain.</sub>
 

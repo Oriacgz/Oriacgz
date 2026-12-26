@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="250" viewBox="0 0 936 250" font-family="monospace" fill="#bae1ff">
+<title>Contribution Activity, 2026-11-26 to 2026-12-26</title>
+<rect width="936" height="250" fill="#112239"/>
+<text x="24" y="31" font-size="18" font-weight="bold">Contribution Activity</text>
+<text x="910" y="31" text-anchor="end" fill="#a4e7de">67 contributions / 31 days</text>
+<path d="M48 204H888" stroke="#395573" stroke-dasharray="4 5"/>
+<text x="38" y="208" text-anchor="end">0</text>
+<path d="M48 168H888" stroke="#395573" stroke-dasharray="4 5"/>
+<text x="38" y="172" text-anchor="end">4</text>
+<path d="M48 132H888" stroke="#395573" stroke-dasharray="4 5"/>
+<text x="38" y="136" text-anchor="end">8</text>
+<path d="M48 96H888" stroke="#395573" stroke-dasharray="4 5"/>
+<text x="38" y="100" text-anchor="end">12</text>
+<path d="M48 60H888" stroke="#395573" stroke-dasharray="4 5"/>
+<text x="38" y="64" text-anchor="end">16</text>
+<polygon points="48,204 48,204 76,204 104,204 132,204 160,195 188,204 216,204 244,204 272,204 300,204 328,204 356,204 384,150 412,204 440,204 468,204 496,204 524,186 552,123 580,204 608,204 636,195 664,123 692,204 720,204 748,78 776,186 804,60 832,159 860,186 888,204 888,204" fill="#6588ab" opacity=".32"/>
+<polyline points="48,204 76,204 104,204 132,204 160,195 188,204 216,204 244,204 272,204 300,204 328,204 356,204 384,150 412,204 440,204 468,204 496,204 524,186 552,123 580,204 608,204 636,195 664,123 692,204 720,204 748,78 776,186 804,60 832,159 860,186 888,204" fill="none" stroke="#a4e7de" stroke-width="2.5"/>
+<rect x="45" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-11-26 / 0</title></rect>
+<text x="48" y="232" text-anchor="middle">Nov 26</text>
+<rect x="73" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-11-27 / 0</title></rect>
+<rect x="101" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-11-28 / 0</title></rect>
+<rect x="129" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-11-29 / 0</title></rect>
+<rect x="157" y="192" width="6" height="6" fill="#ffd6a1"><title>2026-11-30 / 1</title></rect>
+<rect x="185" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-01 / 0</title></rect>
+<text x="188" y="232" text-anchor="middle">Dec 01</text>
+<rect x="213" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-02 / 0</title></rect>
+<rect x="241" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-03 / 0</title></rect>
+<rect x="269" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-04 / 0</title></rect>
+<rect x="297" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-05 / 0</title></rect>
+<rect x="325" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-06 / 0</title></rect>
+<text x="328" y="232" text-anchor="middle">Dec 06</text>
+<rect x="353" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-07 / 0</title></rect>
+<rect x="381" y="147" width="6" height="6" fill="#ffd6a1"><title>2026-12-08 / 6</title></rect>
+<rect x="409" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-09 / 0</title></rect>
+<rect x="437" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-10 / 0</title></rect>
+<rect x="465" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-11 / 0</title></rect>
+<text x="468" y="232" text-anchor="middle">Dec 11</text>
+<rect x="493" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-12 / 0</title></rect>
+<rect x="521" y="183" width="6" height="6" fill="#ffd6a1"><title>2026-12-13 / 2</title></rect>
+<rect x="549" y="120" width="6" height="6" fill="#ffd6a1"><title>2026-12-14 / 9</title></rect>
+<rect x="577" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-15 / 0</title></rect>
+<rect x="605" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-16 / 0</title></rect>
+<text x="608" y="232" text-anchor="middle">Dec 16</text>
+<rect x="633" y="192" width="6" height="6" fill="#ffd6a1"><title>2026-12-17 / 1</title></rect>
+<rect x="661" y="120" width="6" height="6" fill="#ffd6a1"><title>2026-12-18 / 9</title></rect>
+<rect x="689" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-19 / 0</title></rect>
+<rect x="717" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-20 / 0</title></rect>
+<rect x="745" y="75" width="6" height="6" fill="#ffd6a1"><title>2026-12-21 / 14</title></rect>
+<text x="748" y="232" text-anchor="middle">Dec 21</text>
+<rect x="773" y="183" width="6" height="6" fill="#ffd6a1"><title>2026-12-22 / 2</title></rect>
+<rect x="801" y="57" width="6" height="6" fill="#ffd6a1"><title>2026-12-23 / 16</title></rect>
+<rect x="829" y="156" width="6" height="6" fill="#ffd6a1"><title>2026-12-24 / 5</title></rect>
+<rect x="857" y="183" width="6" height="6" fill="#ffd6a1"><title>2026-12-25 / 2</title></rect>
+<rect x="885" y="201" width="6" height="6" fill="#ffd6a1"><title>2026-12-26 / 0</title></rect>
+<text x="888" y="232" text-anchor="middle">Dec 26</text>
+</svg>

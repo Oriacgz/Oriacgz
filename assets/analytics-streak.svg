@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="148" viewBox="0 0 456 148" font-family="monospace" font-weight="bold">
+<title>GitHub Streak</title>
+<path fill="#112239" stroke="#486c8a" d="M8 1H448v7h7V140h-7v7H8v-7H1V8h7Z"/>
+<text x="22" y="34" font-size="20" fill="#bae1ff" text-anchor="start">GitHub Streak</text>
+<text x="431" y="34" font-size="15" fill="#ffd6a1" text-anchor="end">+ * +</text>
+<path d="M22 51H434" stroke="#486c8a" stroke-dasharray="4 4"/>
+<text x="82" y="97" font-size="31" fill="#a4e7de" text-anchor="middle">735</text>
+<text x="82" y="122" font-size="14" fill="#ecf5ff" text-anchor="middle">Contributions</text>
+<text x="228" y="97" font-size="31" fill="#ffd6a1" text-anchor="middle">7</text>
+<text x="228" y="122" font-size="14" fill="#ecf5ff" text-anchor="middle">Current days</text>
+<text x="374" y="97" font-size="31" fill="#bae1ff" text-anchor="middle">7</text>
+<text x="374" y="122" font-size="14" fill="#ecf5ff" text-anchor="middle">Longest days</text>
+</svg>

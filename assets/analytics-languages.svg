@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="244" viewBox="0 0 456 244" font-family="monospace" font-weight="bold">
+<title>Most Used Languages</title>
+<path fill="#112239" stroke="#486c8a" d="M8 1H448v7h7V236h-7v7H8v-7H1V8h7Z"/>
+<text x="22" y="34" font-size="20" fill="#bae1ff" text-anchor="start">Most Used Languages</text>
+<text x="431" y="34" font-size="15" fill="#ffd6a1" text-anchor="end">+ * +</text>
+<path d="M22 51H434" stroke="#486c8a" stroke-dasharray="4 4"/>
+<text x="22" y="76" font-size="14" fill="#ecf5ff" text-anchor="start">Python</text>
+<text x="173" y="76" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="76" font-size="13" fill="#a4e7de" text-anchor="start">####################</text>
+<text x="433" y="76" font-size="15" fill="#a4e7de" text-anchor="end">89.88%</text>
+<text x="22" y="97" font-size="14" fill="#ecf5ff" text-anchor="start">C++</text>
+<text x="173" y="97" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="97" font-size="13" fill="#ffd6a1" text-anchor="start">#</text>
+<text x="433" y="97" font-size="15" fill="#ffd6a1" text-anchor="end">4.56%</text>
+<text x="22" y="118" font-size="14" fill="#ecf5ff" text-anchor="start">JavaScript</text>
+<text x="173" y="118" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="118" font-size="13" fill="#bae1ff" text-anchor="start">#</text>
+<text x="433" y="118" font-size="15" fill="#bae1ff" text-anchor="end">2.50%</text>
+<text x="22" y="139" font-size="14" fill="#ecf5ff" text-anchor="start">Cython</text>
+<text x="173" y="139" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="139" font-size="13" fill="#d9baf9" text-anchor="start">#</text>
+<text x="433" y="139" font-size="15" fill="#d9baf9" text-anchor="end">1.69%</text>
+<text x="22" y="160" font-size="14" fill="#ecf5ff" text-anchor="start">C</text>
+<text x="173" y="160" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="160" font-size="13" fill="#f0acb5" text-anchor="start">#</text>
+<text x="433" y="160" font-size="15" fill="#f0acb5" text-anchor="end">0.60%</text>
+<text x="22" y="181" font-size="14" fill="#ecf5ff" text-anchor="start">TypeScript</text>
+<text x="173" y="181" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="181" font-size="13" fill="#87b7dd" text-anchor="start">#</text>
+<text x="433" y="181" font-size="15" fill="#87b7dd" text-anchor="end">0.48%</text>
+<text x="22" y="202" font-size="14" fill="#ecf5ff" text-anchor="start">CSS</text>
+<text x="173" y="202" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="202" font-size="13" fill="#bddea4" text-anchor="start">#</text>
+<text x="433" y="202" font-size="15" fill="#bddea4" text-anchor="end">0.17%</text>
+<text x="22" y="223" font-size="14" fill="#ecf5ff" text-anchor="start">PowerShell</text>
+<text x="173" y="223" font-size="13" fill="#709cc0" text-anchor="start">......................</text>
+<text x="173" y="223" font-size="13" fill="#edc5aa" text-anchor="start">#</text>
+<text x="433" y="223" font-size="15" fill="#edc5aa" text-anchor="end">0.04%</text>
+</svg>

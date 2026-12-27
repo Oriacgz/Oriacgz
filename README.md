@@ -5,15 +5,15 @@
   <img width="100%" src="./assets/midnight-lake.svg" alt="Snow falling over the alpine lake, with a deer and a sleeping cat"/>
 </picture>
 
-<p align="center"><img src="./assets/greeting.svg" width="500" alt="hi, i'm apoorva"/></p>
+<p align="center"><img src="./assets/greeting.svg" width="500" alt="Hi I'm Apoorva"/></p>
 
-<p align="center"><strong>software engineer in progress</strong> &nbsp; / &nbsp; building things that matter<br/>
-<em>code. coffee. rain. welcome to my digital space.</em></p>
+<p align="center"><strong>Software Engineer In Progress</strong> &nbsp; / &nbsp; Building Things That Matter<br/>
+<em>Code. Coffee. Rain. Welcome To My Digital Space.</em></p>
 
 <p align="center">
 <img src="./assets/degree.svg" width="246" alt="B.E. Information Technology"/>
 <img src="./assets/location.svg" width="84" alt="India"/>
-<img src="./assets/available.svg" width="200" alt="Open to Opportunities"/>
+<img src="./assets/available.svg" width="200" alt="Open To Opportunities"/>
 </p>
 
 <p align="center">
@@ -23,26 +23,27 @@
 <a href="https://www.instagram.com/oriacgzz/"><img src="./assets/link-instagram.svg" width="136" alt="Instagram"/></a>
 </p>
 
-<p align="center"><sub><a href="https://komarev.com/ghpvc/?username=Oriacgz&amp;style=flat-square&amp;color=4a6fa5&amp;label=PROFILE+VIEWS">Profile views</a> &nbsp; &nbsp; <a href="https://img.shields.io/github/followers/Oriacgz?style=flat-square&amp;color=3d5570&amp;labelColor=0d1224&amp;logo=github&amp;label=FOLLOWERS">Followers</a> &nbsp; &nbsp; <a href="https://img.shields.io/github/stars/Oriacgz?style=flat-square&amp;color=8fc1ff&amp;labelColor=0d1224&amp;logo=github&amp;label=STARS">Stars</a></sub></p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Oriacgz&amp;style=flat-square&amp;color=395573&amp;label=Profile+Views" alt="Profile Views"/>
+<a href="https://github.com/Oriacgz?tab=followers"><img src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/followers.svg" alt="Followers"/></a>
+<a href="https://github.com/Oriacgz?tab=repositories&amp;sort=stargazers"><img src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/stars.svg" alt="Stars"/></a>
+</p>
 
 </div>
 
-<p align="center"><img src="./assets/motif-summit.svg" width="302" alt=""/></p>
+<h2 align="center"><img src="./assets/heading-about.svg" width="210" alt="About Me"/></h2>
 
-<h2 align="center">About Me</h2>
+<p align="center"><img src="./assets/about-profile.svg" width="460" alt="Apoorva Puranik / Software Engineer / India / Building &amp; Learning"/></p>
 
-<div align="center">
+<p align="center">
+<img src="./assets/about-backend.svg" width="146" alt="Backend Engineering"/>
+<img src="./assets/about-ai.svg" width="146" alt="Artificial Intelligence"/>
+<img src="./assets/about-ml.svg" width="146" alt="Machine Learning"/>
+<img src="./assets/about-stack.svg" width="146" alt="Full Stack Development"/>
+<img src="./assets/about-cloud.svg" width="146" alt="Cloud &amp; DevOps"/>
+</p>
 
-**Apoorva Puranik** &nbsp; / &nbsp; Software Engineer &nbsp; / &nbsp; India
-
-*Building & Learning*
-
-Backend Engineering &nbsp; / &nbsp; Artificial Intelligence &nbsp; / &nbsp; Machine Learning<br/>
-Full Stack Development &nbsp; / &nbsp; Cloud & DevOps
-
-**"Build. Break. Learn. Repeat."**
-
-</div>
+<p align="center"><strong>"Build. Break. Learn. Repeat."</strong></p>
 
 I'm **Apoorva Puranik**, an Information Technology undergraduate passionate about engineering reliable software and transforming ideas into real-world products.
 
@@ -108,7 +109,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <p align="center"><img src="./assets/motif-pines.svg" width="302" alt=""/></p>
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center"><img src="./assets/heading-stack.svg" width="226" alt="Tech Stack"/></h2>
 
 <div align="center">
 
@@ -190,20 +191,20 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <p align="center"><img src="./assets/motif-lake.svg" width="302" alt=""/></p>
 
-<h2 align="center">GitHub Analytics</h2>
+<h2 align="center"><img src="./assets/heading-analytics.svg" width="324" alt="GitHub Analytics"/></h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Oriacgz&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;border_color=112239&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;icon_color=A4E7DE&amp;ring_color=FFD6A1&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="GitHub Statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oriacgz&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;border_color=112239&amp;bg_color=112239&amp;title_color=BAE1FF&amp;text_color=ECF5FF&amp;border_radius=0&amp;card_width=470&amp;cache_seconds=86400" alt="Most Used Languages"/>
+<img width="405" src="./assets/analytics-stats.svg" alt="GitHub Statistics"/>
+<img width="405" src="./assets/analytics-languages.svg" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Oriacgz&amp;hide_border=true&amp;background=112239&amp;ring=BAE1FF&amp;fire=FFD6A1&amp;currStreakLabel=A4E7DE&amp;currStreakNum=ECF5FF&amp;sideNums=ECF5FF&amp;sideLabels=BAE1FF&amp;dates=A5BED7&amp;stroke=395573&amp;border_radius=0" alt="GitHub Streak"/>
+<img width="405" src="./assets/analytics-streak.svg" alt="GitHub Streak"/>
 
 </div>
 
-<h2 align="center">Contribution Activity</h2>
+<h2 align="center"><img src="./assets/heading-activity.svg" width="387" alt="Contribution Activity"/></h2>
 
 <div align="center">
 
@@ -215,7 +216,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 </div>
 
-<h2 align="center">Contribution Snake</h2>
+<h2 align="center"><img src="./assets/heading-snake.svg" width="364" alt="Contribution Snake"/></h2>
 
 <div align="center">
 
@@ -226,7 +227,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 </div>
 
-<h2 align="center">Current Focus</h2>
+<h2 align="center"><img src="./assets/heading-focus.svg" width="282" alt="Current Focus"/></h2>
 
 <div align="center">
 
@@ -279,7 +280,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <p align="center"><img src="./assets/motif-cat.svg" width="302" alt=""/></p>
 
-<h2 align="center">Beyond The Code</h2>
+<h2 align="center"><img src="./assets/heading-beyond.svg" width="328" alt="Beyond The Code"/></h2>
 
 <div align="center">
 

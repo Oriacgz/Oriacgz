@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="104" viewBox="0 0 146 104" font-family="monospace" font-weight="bold"><title>Cloud &amp; DevOps</title>
+<path fill="#112239" stroke="#395573" d="M6 2H140v4h4v92h-4v4H6v-4H2V6h4Z"/><g font-size="5" transform="translate(44 12)">
+<style>@media(prefers-reduced-motion:no-preference){.light{animation:shine 2.5s ease-in-out infinite alternate}}@keyframes shine{to{opacity:.5}}</style>
+<g class="base" fill="#d6ebff" stroke="#d6ebff" stroke-width=".48">
+<text x="21 24 27 30 33" y="3">#####</text>
+<text x="15 18 36 39" y="6">####</text>
+<text x="12 42" y="9">##</text>
+<text x="6 9 12 42 45 48" y="12">######</text>
+<text x="3 51" y="15">##</text>
+<text x="0 54" y="18">##</text>
+<text x="0 54" y="21">##</text>
+<text x="0 54" y="24">##</text>
+<text x="3 51" y="27">##</text>
+<text x="6 9 12 15 18 21 33 36 39 42 45 48" y="30">############</text>
+</g>
+<g class="base" fill="#52849c" stroke="#52849c" stroke-width=".48">
+<text x="21 24 27 30 33" y="6">+++++</text>
+<text x="15 18 21 24 27 30 33 36 39" y="9">+++++++++</text>
+<text x="15 18 21 24 27 30 33 36 39" y="12">+++++++++</text>
+<text x="6 9 12 15 18 21 24 27 30 33 36 39 42 45 48" y="15">+++++++++++++++</text>
+<text x="3 6 9 12 15 18 21 33 36 39 42 45 48 51" y="18">++++++++++++++</text>
+<text x="3 6 9 12 15 18 36 39 42 45 48 51" y="21">++++++++++++</text>
+<text x="3 6 9 12 15 39 42 45 48 51" y="24">++++++++++</text>
+<text x="6 9 12 15 18 21 33 36 39 42 45 48" y="27">++++++++++++</text>
+</g>
+<g class="base" fill="#223957" stroke="#223957" stroke-width=".48">
+</g>
+<g class="light" fill="#ffd6a1" stroke="#ffd6a1" stroke-width=".48">
+<text x="24 27 30" y="18">***</text>
+<text x="21 24 27 30 33" y="21">*****</text>
+<text x="18 21 27 33 36" y="24">*****</text>
+<text x="27" y="27">*</text>
+<text x="27" y="30">*</text>
+<text x="27" y="33">*</text>
+<text x="27" y="36">*</text>
+<text x="27" y="39">*</text>
+</g>
+</g><g text-anchor="middle" font-size="14" fill="#d6ebff"><text x="73" y="72">Cloud</text><text x="73" y="90">&amp; DevOps</text></g>
+</svg>

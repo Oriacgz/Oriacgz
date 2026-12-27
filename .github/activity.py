@@ -7,6 +7,7 @@ from pathlib import Path
 query = """
 query($login: String!) {
   user(login: $login) {
+    followers { totalCount }
     contributionsCollection {
       contributionCalendar {
         weeks { contributionDays { date contributionCount } }
@@ -14,6 +15,20 @@ query($login: String!) {
     }
   }
 }
+"""
+
+def badge(label, number, color):
+    value = f"{number:,}"
+    split = 12 + 7 * len(label)
+    width = split + 14 + 7 * len(value)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" role="img" aria-label="{label}: {value}">
+<title>{label}: {value}</title>
+<rect width="{width}" height="20" fill="{color}"/>
+<rect width="{split}" height="20" fill="#112239"/>
+<g fill="#fff" font-family="monospace" font-size="11" text-anchor="middle">
+<text x="{split/2}" y="14">{label}</text>
+<text x="{(width+split)/2}" y="14">{value}</text>
+</g></svg>
 """
 
 def graph(days):
@@ -43,9 +58,21 @@ def graph(days):
 
 if __name__ == "__main__":
     result = subprocess.check_output(["gh", "api", "graphql", "-f", "query=" + query, "-f", "login=Oriacgz"])
-    weeks = json.loads(result)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    user = json.loads(result)["data"]["user"]
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
     days = [day for week in weeks for day in week["contributionDays"]][-31:]
     if len(days) != 31:
         raise ValueError("Incomplete contribution calendar")
     Path("dist").mkdir(exist_ok=True)
     Path("dist/activity.svg").write_text(graph(days), encoding="ascii")
+
+    # Sum stars on public, non-fork repositories across all pages.
+    counts = subprocess.check_output([
+        "gh", "api", "--paginate", "users/Oriacgz/repos?type=owner&per_page=100",
+        "--jq", ".[] | select(.fork == false) | .stargazers_count"
+    ])
+    stars = sum(map(int, counts.split()))
+    Path("dist/stars.svg").write_text(badge("Stars", stars, "#956230"), encoding="ascii")
+    Path("dist/followers.svg").write_text(
+        badge("Followers", user["followers"]["totalCount"], "#316f70"), encoding="ascii"
+    )

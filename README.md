@@ -212,8 +212,6 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
   <img width="98%" src="https://raw.githubusercontent.com/Oriacgz/Oriacgz/output/activity.svg" alt="GitHub Contribution Activity over the last 31 days"/>
 </a>
 
-[View my latest contributions and development activity on GitHub.](https://github.com/Oriacgz?tab=overview)
-
 </div>
 
 <h2 align="center"><img src="./assets/heading-snake.svg" width="364" alt="Contribution Snake"/></h2>

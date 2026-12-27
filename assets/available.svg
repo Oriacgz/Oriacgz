@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="36" viewBox="0 0 200 36"><title>Open to Opportunities</title>
+<path fill="#14283a" d="M5 1H195v4h4v26h-4v4H5v-4H1V5h4Z"/>
+<text x="20.4" y="11.8" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">#</text>
+<text x="15.75 17.3 18.85 20.4 21.95" y="13.35" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">#####</text>
+<text x="14.2 15.75 17.3 18.85 20.4 21.95" y="14.9" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">######</text>
+<text x="9.55 11.1 14.2 15.75 17.3 18.85 20.4" y="16.45" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">#######</text>
+<text x="9.55 11.1 12.65 14.2 15.75 17.3 18.85" y="18.0" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">#######</text>
+<text x="11.1 12.65 14.2 15.75 17.3" y="19.55" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">#####</text>
+<text x="12.65 14.2" y="21.1" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">##</text>
+<text x="11.1 12.65" y="22.65" font-family="monospace" font-size="2.573" font-weight="bold" fill="#a4e7de" stroke="#a4e7de" stroke-width=".42">##</text>
+<text x="9.55 11.1" y="24.2" font-family="monospace" font-size="2.573" font-weight="bold" fill="#709cc0" stroke="#709cc0" stroke-width=".42">**</text>
+<text x="33" y="23" font-family="monospace" font-size="13" font-weight="bold" fill="#a4e7de">Open to Opportunities</text></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 159 21" width="159" height="21" font-family="monospace" font-size="5" font-weight="bold"><title>rating-3</title>
+<style>@media(prefers-reduced-motion:no-preference){.light{animation:shine 2.5s ease-in-out infinite alternate}}@keyframes shine{to{opacity:.5}}</style>
+<g class="base" fill="#efb86b" stroke="#efb86b" stroke-width=".48">
+<text x="12 45 78" y="3">###</text>
+<text x="9 12 15 42 45 48 75 78 81" y="6">#########</text>
+<text x="0 3 6 9 12 15 18 21 24 33 36 39 42 45 48 51 54 57 66 69 72 75 78 81 84 87 90" y="9">###########################</text>
+<text x="3 6 9 12 15 18 21 36 39 42 45 48 51 54 69 72 75 78 81 84 87" y="12">#####################</text>
+<text x="6 9 12 15 18 39 42 45 48 51 72 75 78 81 84" y="15">###############</text>
+<text x="3 6 18 21 36 39 51 54 69 72 84 87" y="18">############</text>
+<text x="3 21 36 54 69 87" y="21">######</text>
+</g>
+<g class="base" fill="#496682" stroke="#496682" stroke-width=".48">
+<text x="111 144" y="3">==</text>
+<text x="108 111 114 141 144 147" y="6">======</text>
+<text x="99 102 105 108 111 114 117 120 123 132 135 138 141 144 147 150 153 156" y="9">==================</text>
+<text x="102 105 108 111 114 117 120 135 138 141 144 147 150 153" y="12">==============</text>
+<text x="105 108 111 114 117 138 141 144 147 150" y="15">==========</text>
+<text x="102 105 117 120 135 138 150 153" y="18">========</text>
+<text x="102 120 135 153" y="21">====</text>
+</g>
+</svg>

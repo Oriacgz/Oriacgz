@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="46" viewBox="0 0 136 46"><title>Instagram</title>
+<path fill="#112239" stroke="#486c8a" d="M6 2H130v4h4v33h-4v4H6v-4H2V6h4Z"/><path stroke="#709cc0" d="M7 3H129"/><path stroke="#203857" stroke-width="3" d="M7 41H129"/>
+<text x="16 18 20 22 24 26 28 30" y="13.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="14 16 18 20 22 24 26 28 30 32" y="15.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">##########</text>
+<text x="12 14 32 34" y="17.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">####</text>
+<text x="12 14 22 24 32 34" y="19.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">######</text>
+<text x="28" y="19.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#fff0cd" stroke="#fff0cd" stroke-width=".42">+</text>
+<text x="12 14 20 22 24 26 32 34" y="21.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="12 14 18 20 26 28 32 34" y="23.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="12 14 18 20 26 28 32 34" y="25.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="12 14 20 22 24 26 32 34" y="27.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="12 14 22 24 32 34" y="29.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">######</text>
+<text x="12 14 32 34" y="31.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">####</text>
+<text x="14 16 18 20 22 24 26 28 30 32" y="33.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">##########</text>
+<text x="16 18 20 22 24 26 28 30" y="35.0" font-family="monospace" font-size="3.32" font-weight="bold" fill="#d7c5f1" stroke="#d7c5f1" stroke-width=".42">########</text>
+<text x="45" y="28" font-family="monospace" font-size="15" font-weight="bold" fill="#ecf5ff">Instagram</text></svg>

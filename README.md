@@ -5,17 +5,25 @@
   <img width="100%" src="./assets/midnight-lake.svg" alt="Snow falling over the alpine lake, with a deer and a sleeping cat"/>
 </picture>
 
-# hi, i'm apoorva
+<p align="center"><img src="./assets/greeting.svg" width="500" alt="hi, i'm apoorva"/></p>
 
-**software engineer in progress** &nbsp; / &nbsp; building things that matter
+<p align="center"><strong>software engineer in progress</strong> &nbsp; / &nbsp; building things that matter<br/>
+<em>code. coffee. rain. welcome to my digital space.</em></p>
 
-*code. coffee. rain. welcome to my digital space.*
+<p align="center">
+<img src="./assets/degree.svg" width="246" alt="B.E. Information Technology"/>
+<img src="./assets/location.svg" width="84" alt="India"/>
+<img src="./assets/available.svg" width="200" alt="Open to Opportunities"/>
+</p>
 
-B.E. Information Technology &nbsp; / &nbsp; India &nbsp; / &nbsp; **Open to Opportunities**
+<p align="center">
+<a href="https://www.linkedin.com/in/apoorva-puranik-62702b273/"><img src="./assets/link-linkedin.svg" width="136" alt="LinkedIn"/></a>
+<a href="mailto:papoorva25@gmail.com"><img src="./assets/link-gmail.svg" width="136" alt="Gmail"/></a>
+<a href="https://github.com/Oriacgz"><img src="./assets/link-github.svg" width="136" alt="GitHub"/></a>
+<a href="https://www.instagram.com/oriacgzz/"><img src="./assets/link-instagram.svg" width="136" alt="Instagram"/></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/apoorva-puranik-62702b273/) &nbsp; / &nbsp; [Gmail](mailto:papoorva25@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/Oriacgz) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/oriacgzz/)
-
-[Profile views](https://komarev.com/ghpvc/?username=Oriacgz&style=flat-square&color=4a6fa5&label=PROFILE+VIEWS) &nbsp; - &nbsp; [Followers](https://img.shields.io/github/followers/Oriacgz?style=flat-square&color=3d5570&labelColor=0d1224&logo=github&label=FOLLOWERS) &nbsp; - &nbsp; [Stars](https://img.shields.io/github/stars/Oriacgz?style=flat-square&color=8fc1ff&labelColor=0d1224&logo=github&label=STARS)
+<p align="center"><sub><a href="https://komarev.com/ghpvc/?username=Oriacgz&amp;style=flat-square&amp;color=4a6fa5&amp;label=PROFILE+VIEWS">Profile views</a> &nbsp; &nbsp; <a href="https://img.shields.io/github/followers/Oriacgz?style=flat-square&amp;color=3d5570&amp;labelColor=0d1224&amp;logo=github&amp;label=FOLLOWERS">Followers</a> &nbsp; &nbsp; <a href="https://img.shields.io/github/stars/Oriacgz?style=flat-square&amp;color=8fc1ff&amp;labelColor=0d1224&amp;logo=github&amp;label=STARS">Stars</a></sub></p>
 
 </div>
 
@@ -44,13 +52,13 @@ I enjoy building scalable APIs, designing database architectures, integrating in
 
 Beyond programming, I explore **motion graphics, video editing, gaming, and creative technology**.
 
-<h2 align="center">What I Do</h2>
+<h2 align="center"><img src="./assets/heading-work.svg" width="217" alt="What I Do"/></h2>
 
-<table>
+<table align="center">
 <tr>
 <td width="50%" valign="top">
 
-### AI / Machine Learning
+<p align="center"><img width="70" src="./assets/work-network.svg" alt=""/><br/><strong>AI / Machine Learning</strong></p>
 
 - Machine Learning Models
 - NLP & LLM Applications
@@ -61,7 +69,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </td>
 <td width="50%" valign="top">
 
-### Backend Engineering
+<p align="center"><img width="70" src="./assets/work-servers.svg" alt=""/><br/><strong>Backend Engineering</strong></p>
 
 - REST API Development
 - Database Design
@@ -75,7 +83,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 <tr>
 <td width="50%" valign="top">
 
-### Full Stack Development
+<p align="center"><img width="70" src="./assets/work-layers.svg" alt=""/><br/><strong>Full Stack Development</strong></p>
 
 - React & Modern Frontend
 - Node.js / Express
@@ -86,7 +94,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 </td>
 <td width="50%" valign="top">
 
-### Cloud & DevOps
+<p align="center"><img width="70" src="./assets/work-cloud.svg" alt=""/><br/><strong>Cloud &amp; DevOps</strong></p>
 
 - Git & GitHub
 - Docker & Linux
@@ -169,15 +177,16 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 </div>
 
-<h2 align="center">AI / ML Expertise</h2>
+<h2 align="center"><img src="./assets/heading-expertise.svg" width="332" alt="AI / ML Expertise"/></h2>
 
-| Domain | Proficiency | Tools & Concepts |
-|:---|:---:|:---|
-| Machine Learning | 4 / 5 | Scikit-learn, XGBoost, Classification, Model Tuning |
-| Deep Learning | 3 / 5 | Neural Networks, TensorFlow, PyTorch |
-| NLP & LLMs | 4 / 5 | Transformers, Embeddings, RAG, LLM Integration |
-| Data Engineering | 3 / 5 | Pandas, NumPy, Data Preprocessing |
-| MLOps | 3 / 5 | Model Deployment, Docker, API Integration |
+<table align="center">
+<tr><th>Domain<br/><sub>Proficiency</sub></th><th>Tools &amp; Concepts</th></tr>
+<tr><td align="center"><strong>Machine Learning</strong><br/><img width="87" src="./assets/rating-4.svg" alt=""/> <sub>4 / 5</sub></td><td>Scikit-learn, XGBoost, Classification, Model Tuning</td></tr>
+<tr><td align="center"><strong>Deep Learning</strong><br/><img width="87" src="./assets/rating-3.svg" alt=""/> <sub>3 / 5</sub></td><td>Neural Networks, TensorFlow, PyTorch</td></tr>
+<tr><td align="center"><strong>NLP &amp; LLMs</strong><br/><img width="87" src="./assets/rating-4.svg" alt=""/> <sub>4 / 5</sub></td><td>Transformers, Embeddings, RAG, LLM Integration</td></tr>
+<tr><td align="center"><strong>Data Engineering</strong><br/><img width="87" src="./assets/rating-3.svg" alt=""/> <sub>3 / 5</sub></td><td>Pandas, NumPy, Data Preprocessing</td></tr>
+<tr><td align="center"><strong>MLOps</strong><br/><img width="87" src="./assets/rating-3.svg" alt=""/> <sub>3 / 5</sub></td><td>Model Deployment, Docker, API Integration</td></tr>
+</table>
 
 <p align="center"><img src="./assets/motif-lake.svg" width="302" alt=""/></p>
 
@@ -290,14 +299,19 @@ When I'm not coding, you'll probably find me:
 
 <p align="center"><img src="./assets/motif-mail.svg" width="302" alt=""/></p>
 
-<h2 align="center">Let&#x27;s Connect</h2>
+<h2 align="center"><img src="./assets/heading-connect.svg" width="268" alt="Let's Connect"/></h2>
 
 <div align="center">
 
 **Let's build something interesting.**<br/>
 Open to ideas and collaboration.
 
-[Email](mailto:papoorva25@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/apoorva-puranik-62702b273/) &nbsp; / &nbsp; [GitHub](https://github.com/Oriacgz) &nbsp; / &nbsp; [Instagram](https://www.instagram.com/oriacgzz/)
+<p align="center">
+<a href="mailto:papoorva25@gmail.com"><img src="./assets/link-email.svg" alt="Email" width="136"/></a>
+<a href="https://www.linkedin.com/in/apoorva-puranik-62702b273/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="136"/></a>
+<a href="https://github.com/Oriacgz"><img src="./assets/link-github.svg" alt="GitHub" width="136"/></a>
+<a href="https://www.instagram.com/oriacgzz/"><img src="./assets/link-instagram.svg" alt="Instagram" width="136"/></a>
+</p>
 
 **"Build. Break. Learn. Repeat."**
 

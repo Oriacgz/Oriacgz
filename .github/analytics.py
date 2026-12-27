@@ -23,12 +23,44 @@ def repositories():
         page = user("""
           repositories(first:40,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,after:%s) {
             pageInfo { hasNextPage endCursor }
-            nodes { stargazerCount languages(first:100) { edges {size node {name}} } }
+            nodes { name defaultBranchRef {name} stargazerCount languages(first:100) { edges {size node {name}} } }
           }""" % cursor)["repositories"]
         yield from page["nodes"]
         if not page["pageInfo"]["hasNextPage"]:
             break
         cursor = json.dumps(page["pageInfo"]["endCursor"])
+
+
+def source_sizes(repo, branch, extensions, prefix=""):
+    tree = json.loads(subprocess.check_output([
+        "gh", "api", f"repos/Oriacgz/{repo}/git/trees/{branch}?recursive=1"
+    ]))
+    if tree["truncated"]:
+        raise ValueError(f"Incomplete source tree for {repo}")
+    totals = Counter()
+    for entry in tree["tree"]:
+        path = Path(entry["path"])
+        if entry["type"] != "blob" or not entry["path"].startswith(prefix):
+            continue
+        if {"myenv", "target", "node_modules", ".venv"} & set(path.parts):
+            continue
+        if path.suffix in extensions:
+            totals[extensions[path.suffix]] += entry["size"]
+    return totals
+
+
+def language_sizes(repo):
+    sizes = Counter({e["node"]["name"]: e["size"] for e in repo["languages"]["edges"]})
+    name = repo["name"]
+    if name == "rust_basic" and not sizes["Rust"]:
+        # The source lives on master. main contains only a README.
+        sizes.update(source_sizes(name, "master", {".rs": "Rust"}, "src/"))
+    if name == "HistoFacts-Streamlit-" and sizes["Cython"]:
+        # Cached Linguist totals still include myenv's compiled dependencies.
+        return source_sizes(name, repo["defaultBranchRef"]["name"], {
+            ".py": "Python", ".js": "JavaScript", ".css": "CSS", ".html": "HTML"
+        })
+    return sizes
 
 
 def history(first, today):
@@ -124,8 +156,7 @@ def main():
     repos = list(repositories())
     languages = Counter()
     for repo in repos:
-        for edge in repo["languages"]["edges"]:
-            languages[edge["node"]["name"]] += edge["size"]
+        languages.update(language_sizes(repo))
     calendar = history(date.fromisoformat(profile["createdAt"][:10]), today)
     if not languages or not calendar:
         raise ValueError("Missing GitHub profile data")

@@ -227,12 +227,6 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <h2 align="center"><img src="./assets/heading-focus.svg" width="282" alt="Current Focus"/></h2>
 
-<div align="center">
-
-**Apoorva Puranik**
-
-</div>
-
 <table align="center">
 <tr>
 <td width="50%" valign="top">
@@ -282,7 +276,7 @@ Beyond programming, I explore **motion graphics, video editing, gaming, and crea
 
 <div align="center">
 
-*Code by day. Create by night. Rainy nights & Lo-Fi beats.*<br/>
+*Code by day. Create by night*<br/>
 Gaming | Editing | Engineering<br/>
 Always learning. Always building.
 
@@ -292,8 +286,6 @@ When I'm not coding, you'll probably find me:
 
 - Playing competitive games
 - Creating edits and motion graphics
-- Listening to lo-fi and ambient music
-- Enjoying rainy-night aesthetics
 - Experimenting with emerging technology
 
 <p align="center"><img src="./assets/motif-mail.svg" width="302" alt=""/></p>
@@ -318,7 +310,4 @@ Open to ideas and collaboration.
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lake-ripples-still.svg"/>
   <img width="100%" src="./assets/lake-ripples.svg" alt="Monsoon rain and a waterfall flowing into the lake"/>
 </picture>
-
-<sub>Designed with code, coffee, and a little bit of rain.</sub>
-
 </div>

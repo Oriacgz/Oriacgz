@@ -43,8 +43,6 @@
 <img src="./assets/about-cloud.svg" width="146" alt="Cloud &amp; DevOps"/>
 </p>
 
-<p align="center"><strong>"Build. Break. Learn. Repeat."</strong></p>
-
 I'm **Apoorva Puranik**, an Information Technology undergraduate passionate about engineering reliable software and transforming ideas into real-world products.
 
 My interests lie at the intersection of **Backend Engineering, AI/ML, Full Stack Development and Cloud Technologies**.
